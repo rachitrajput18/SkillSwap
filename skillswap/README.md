@@ -10,9 +10,6 @@ A peer-to-peer skill exchange for students who can teach one thing and want to l
 ## Technologies
 HTML, CSS, vanilla JavaScript, DOM manipulation, LocalStorage. No libraries (Google Fonts only).
 
-## Setup
-Unzip and open `login.html` in a modern browser.
-
 ## Structure
 - `login.html`, `js/login.js`: login and sign-up
 - `index.html`: main page
