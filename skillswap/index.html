@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillSwap</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>SkillSwap</h1>
+    <p>Teach what you know. Learn what you don’t.</p>
+    <span id="welcome"></span> <button id="logout">Log out</button>
+    <button type="button" id="themeBtn" aria-label="Switch light or dark mode">
+      <svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M19 5l-1.500 1.500M6.500 17.500L5 19"/></svg>
+      <svg viewBox="0 0 24 24" class="moon"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>
+    </button>
+  </header>
+  <nav id="tabs">
+    <button data-tab="discover">Discover</button>
+    <button data-tab="requests">Requests</button>
+    <button data-tab="profile">Profile</button>
+  </nav>
+  <p id="message" role="status"></p>
+  <main>
+    <section id="discover">
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search name or skill" aria-label="Search name or skill">
+        <select id="skillFilter" aria-label="Filter by skill taught"></select>
+      </div>
+      <div id="people" class="grid"></div>
+    </section>
+    <section id="requests"></section>
+    <section id="profile">
+      <form id="profileForm">
+        <label>Name <input name="name" required maxlength="40"></label>
+        <label>Skills you teach (comma separated) <input name="teach" required></label>
+        <label>Skills you want to learn (comma separated) <input name="want" required></label>
+        <button name="save">Save changes</button>
+      </form>
+    </section>
+  </main>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

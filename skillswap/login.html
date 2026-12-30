@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in to SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="loginPage">
+    <h1>SkillSwap</h1>
+    <button type="button" id="themeBtn" aria-label="Switch light or dark mode">
+      <svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M19 5l-1.500 1.500M6.500 17.500L5 19"/></svg>
+      <svg viewBox="0 0 24 24" class="moon"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>
+    </button>
+    <p>Teach what you know. Learn what you don’t.</p>
+    <p id="message" role="status"></p>
+    <div class="tabs">
+      <button type="button" id="loginTab" class="active">Log in</button>
+      <button type="button" id="signupTab">Sign up</button>
+    </div>
+    <section id="loginBox" class="active">
+      <form id="loginForm">
+        <label>College email <input name="email" type="email" required placeholder="name.26bcs99999@sst.scaler.com"></label>
+        <label>Password <input name="password" type="password" required></label>
+        <button>Log in</button>
+      </form>
+    </section>
+    <section id="signupBox">
+      <form id="signupForm">
+        <label>Name <input name="name" required maxlength="40"></label>
+        <label>College email <input name="email" type="email" required placeholder="name.26bcs99999@sst.scaler.com"></label>
+        <label>Password <input name="password" type="password" required minlength="4"></label>
+        <label>Skills you teach (comma separated) <input name="teach" required></label>
+        <label>Skills you want to learn (comma separated) <input name="want" required></label>
+        <button>Sign up</button>
+      </form>
+    </section>
+  </main>
+  <script src="data.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
